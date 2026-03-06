@@ -1,0 +1,155 @@
+2026-02-19 13:28:24,231 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-19 13:28:37,477 - INFO - Configuration for 'tomer' is valid.
+2026-02-19 13:28:37,478 - INFO - Initiating bash script for: tomer
+2026-02-19 13:28:37,591 - INFO - --- Infrastructure Provisioning Tool Finished ---
+2026-02-25 12:47:56,345 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 12:48:07,178 - INFO - Configuration for 'tomer' is valid.
+2026-02-25 12:48:07,179 - INFO - Initiating script for: tomer
+2026-02-25 12:48:07,221 - ERROR - Script failed: 'sh' is not recognized as an internal or external command,
+operable program or batch file.
+
+2026-02-25 12:48:07,255 - INFO - --- Infrastructure Provisioning Tool Finished ---
+2026-02-25 12:52:59,863 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 12:53:13,367 - INFO - Configuration for 'TOMERTEST2' is valid.
+2026-02-25 12:53:13,367 - INFO - Initiating script for: TOMERTEST2
+2026-02-25 12:53:13,415 - ERROR - Script failed: 'sh' is not recognized as an internal or external command,
+operable program or batch file.
+2026-02-25 12:53:13,416 - INFO - --- Infrastructure Provisioning Tool Finished ---
+2026-02-25 12:54:16,368 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 12:54:26,149 - INFO - Configuration for 'TOMER' is valid.
+2026-02-25 12:54:26,150 - INFO - Initiating script for: TOMER
+2026-02-25 12:54:28,138 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: TOMER
+Service installed successfully!
+--- Installation Complete ---
+2026-02-25 12:54:28,139 - INFO - Provisioning for TOMER completed successfully!
+2026-02-25 12:54:28,139 - INFO - --- Infrastructure Provisioning Tool Finished ---
+2026-02-25 13:17:41,869 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 13:18:32,646 - ERROR - Error during execution: 2 validation errors for VMConfig
+ram
+  Input should be less than or equal to 128 [type=less_than_equal, input_value=200, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/less_than_equal
+cpu
+  Input should be less than or equal to 32 [type=less_than_equal, input_value=200, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/less_than_equal
+2026-02-25 13:18:32,647 - INFO - --- Tool Finished ---
+2026-02-25 13:19:12,417 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 13:19:21,576 - INFO - Input validated successfully: test2
+2026-02-25 13:19:21,580 - INFO - Configuration successfully saved to ..\configs\instances.json
+2026-02-25 13:19:21,580 - INFO - Initiating script for: test2
+2026-02-25 13:19:23,163 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test2
+Service installed successfully!
+--- Installation Complete ---
+2026-02-25 13:19:23,164 - INFO - Provisioning for test2 completed successfully!
+2026-02-25 13:19:23,165 - INFO - --- Tool Finished ---
+2026-02-25 13:23:48,787 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 13:23:59,267 - INFO - Input validated successfully: test3
+2026-02-25 13:23:59,270 - INFO - Configuration saved at: C:\Users\tomer\Desktop\infra_provisioner_tool\configs\instances.json
+2026-02-25 13:23:59,271 - INFO - Initiating script for: test3
+2026-02-25 13:24:01,121 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test3
+Service installed successfully!
+--- Installation Complete ---
+2026-02-25 13:24:01,121 - INFO - Provisioning for test3 completed successfully!
+2026-02-25 13:24:01,122 - INFO - --- Tool Finished ---
+2026-02-25 13:53:08,868 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 13:53:21,289 - INFO - Input validated successfully: test4
+2026-02-25 13:53:21,292 - INFO - Configuration saved at: c:\Users\tomer\Desktop\infra_provisioner_tool\configs\instances.json
+2026-02-25 13:53:21,295 - INFO - Terraform variables generated at: c:\Users\tomer\Desktop\infra_provisioner_tool\terraform\terraform.tfvars
+2026-02-25 13:53:21,295 - INFO - Initiating script for: test4
+2026-02-25 13:53:21,856 - INFO - Script output:
+
+2026-02-25 13:53:21,856 - INFO - Provisioning for test4 completed successfully!
+2026-02-25 13:53:21,856 - INFO - --- Tool Finished ---
+2026-02-25 14:00:37,166 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 14:00:44,024 - INFO - Machine object created: test5 (4 Cores, 7GB RAM)
+2026-02-25 14:00:44,027 - INFO - Configuration saved at: c:\Users\tomer\Desktop\infra_provisioner_tool\configs\instances.json
+2026-02-25 14:00:44,028 - INFO - Terraform variables generated at: c:\Users\tomer\Desktop\infra_provisioner_tool\terraform\terraform.tfvars
+2026-02-25 14:00:44,028 - INFO - Initiating provisioning for: test5
+2026-02-25 14:00:44,029 - INFO - Initiating script for: test5
+2026-02-25 14:00:46,211 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test5
+Service installed successfully!
+--- Installation Complete ---
+2026-02-25 14:00:46,212 - INFO - --- Tool Finished ---
+2026-02-25 14:04:16,672 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 14:04:29,412 - INFO - Machine object created: test6 (5 Cores, 4GB RAM)
+2026-02-25 14:04:29,415 - INFO - Configuration saved at: c:\Users\tomer\Desktop\infra_provisioner_tool\configs\instances.json
+2026-02-25 14:04:29,417 - INFO - Terraform variables generated at: c:\Users\tomer\Desktop\infra_provisioner_tool\terraform\terraform.tfvars
+2026-02-25 14:04:29,417 - INFO - Initiating provisioning for: test6
+2026-02-25 14:04:29,418 - INFO - Initiating script for: test6
+2026-02-25 14:04:31,155 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test6
+Service installed successfully!
+--- Installation Complete ---
+2026-02-25 14:04:31,155 - INFO - --- Tool Finished ---
+2026-02-25 14:06:37,757 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 14:06:50,454 - INFO - Machine object created: test7 (5 Cores, 6GB RAM)
+2026-02-25 14:06:50,458 - INFO - Configuration saved at: c:\Users\tomer\Desktop\infra_provisioner_tool\configs\instances.json
+2026-02-25 14:06:50,460 - INFO - Terraform variables generated at: c:\Users\tomer\Desktop\infra_provisioner_tool\terraform\terraform.tfvars
+2026-02-25 14:06:50,460 - INFO - Initiating provisioning for: test7
+2026-02-25 14:06:50,461 - INFO - Initiating script for: test7
+2026-02-25 14:06:52,221 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test7
+Service installed successfully!
+--- Installation Complete ---
+2026-02-25 14:06:52,222 - INFO - Connecting to test7 to install Nginx via Bash...
+2026-02-25 14:06:52,224 - ERROR - An unexpected error occurred during Bash execution: [WinError 2] The system cannot find the file specified
+2026-02-25 14:06:52,224 - INFO - Initiating script for: test7
+2026-02-25 14:06:54,135 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test7
+Service installed successfully!
+--- Installation Complete ---
+2026-02-25 14:06:54,136 - INFO - --- Tool Finished ---
+2026-02-25 14:08:09,964 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-02-25 14:08:20,385 - INFO - Machine object created: test8 (7 Cores, 6GB RAM)
+2026-02-25 14:08:20,389 - INFO - Configuration saved at: c:\Users\tomer\Desktop\infra_provisioner_tool\configs\instances.json
+2026-02-25 14:08:20,391 - INFO - Terraform variables generated at: c:\Users\tomer\Desktop\infra_provisioner_tool\terraform\terraform.tfvars
+2026-02-25 14:08:20,392 - INFO - Initiating provisioning for: test8
+2026-02-25 14:08:20,393 - INFO - Initiating script for: test8
+2026-02-25 14:08:22,143 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test8
+Service installed successfully!
+--- Installation Complete ---
+2026-02-25 14:08:22,143 - INFO - Connecting to test8 to install Nginx via Bash...
+2026-02-25 14:08:22,188 - ERROR - Bash Script failed with code 1
+2026-02-25 14:08:22,189 - ERROR - Error: 'bash' is not recognized as an internal or external command,
+operable program or batch file.
+2026-02-25 14:08:22,189 - INFO - Initiating script for: test8
+2026-02-25 14:08:24,215 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test8
+Service installed successfully!
+--- Installation Complete ---
+2026-02-25 14:08:24,216 - INFO - --- Tool Finished ---
+2026-03-06 13:07:14,458 - INFO - --- Infrastructure Provisioning Tool Started ---
+2026-03-06 13:07:31,441 - INFO - Machine object created: test10 (5 Cores, 4GB RAM)
+2026-03-06 13:07:31,445 - INFO - Configuration saved at: c:\Users\tomer\Desktop\infra_provisioner_tool\configs\instances.json
+2026-03-06 13:07:31,447 - INFO - Terraform variables generated at: c:\Users\tomer\Desktop\infra_provisioner_tool\terraform\terraform.tfvars
+2026-03-06 13:07:31,448 - INFO - Initiating provisioning for: test10
+2026-03-06 13:07:31,449 - INFO - Initiating script for: test10
+2026-03-06 13:07:33,240 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test10
+Service installed successfully!
+--- Installation Complete ---
+2026-03-06 13:07:33,241 - INFO - Connecting to test10 to install Nginx via Bash...
+2026-03-06 13:07:33,283 - ERROR - Bash Script failed with code 1
+2026-03-06 13:07:33,283 - ERROR - Error: 'bash' is not recognized as an internal or external command,
+operable program or batch file.
+2026-03-06 13:07:33,284 - INFO - Initiating script for: test10
+2026-03-06 13:07:35,141 - INFO - Script output:
+--- Starting Installation ---
+Installing service on VM: test10
+Service installed successfully!
+--- Installation Complete ---
+2026-03-06 13:07:35,142 - INFO - --- Tool Finished ---

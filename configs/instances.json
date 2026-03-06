@@ -1,0 +1,50 @@
+[
+    {
+        "name": "test3",
+        "ram": 8,
+        "cpu": 3,
+        "os": "Ubuntu 22.04"
+    },
+    {
+        "name": "test4",
+        "ram": 8,
+        "cpu": 2,
+        "os": "Ubuntu 22.04"
+    },
+    {
+        "name": "test5",
+        "ram": 7,
+        "cpu": 4,
+        "os": "Ubuntu 22.04"
+    },
+    {
+        "name": "test6",
+        "ram": 4,
+        "cpu": 5,
+        "os": "Ubuntu 22.04"
+    },
+    {
+        "name": "test7",
+        "ram": 6,
+        "cpu": 5,
+        "os": "Ubuntu 22.04"
+    },
+    {
+        "name": "test8",
+        "ram": 6,
+        "cpu": 7,
+        "os": "Ubuntu 22.04"
+    },
+    {
+        "name": "test9",
+        "ram": 6,
+        "cpu": 7,
+        "os": "Ubuntu 22.04"
+    },
+    {
+        "name": "test10",
+        "ram": 4,
+        "cpu": 5,
+        "os": "Ubuntu 22.04"
+    }
+]
